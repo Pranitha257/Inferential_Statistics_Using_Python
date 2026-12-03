@@ -1,7 +1,7 @@
 # Inferential Statistics in Action
 ### Food Delivery Analytics Using Python
 
-**Author:** Akhilesh  
+**Author:** Gouru Sai Pranitha
 **Project type:** Data Analytics / Data Science learning project
 
 ## Overview
