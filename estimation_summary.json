@@ -1,0 +1,13 @@
+{
+  "population_size": 10000,
+  "sample_size": 100,
+  "population_mean": 29.661011865999967,
+  "sample_mean": 34.04504569041906,
+  "sample_sd": 31.428455673171452,
+  "standard_error": 3.142845567317145,
+  "margin_of_error": 6.23608745088891,
+  "confidence_level": 0.95,
+  "ci_lower": 27.80895823953015,
+  "ci_upper": 40.28113314130797,
+  "contains_population_mean": true
+}
